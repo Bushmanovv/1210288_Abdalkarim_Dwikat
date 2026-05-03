@@ -1,0 +1,51 @@
+Chronologic VCS simulator copyright 1991-2022
+Contains Synopsys proprietary information.
+Compiler version T-2022.06-SP2_Full64; Runtime version T-2022.06-SP2_Full64;  May  3 18:17 2026
+NOTE: automatic random seed used: 411177229
+[250] GEN[0]: addr=a4ba data_in=e5
+[250] GEN[1]: addr=fa8f data_in=29
+[250] GEN[2]: addr=a732 data_in=60
+[250] GEN[3]: addr=8709 data_in=34
+[250] GEN[4]: addr=e171 data_in=5f
+[250] GEN[5]: addr=1546 data_in=b
+[250] GEN[6]: addr=ff9e data_in=8
+[250] GEN[7]: addr=7a84 data_in=c
+[250] GEN[8]: addr=ccad data_in=38
+[250] GEN[9]: addr=d20 data_in=44
+[750] DRV[0]: addr=a4ba expected=1e5 got=1e5
+[1250] DRV[1]: addr=fa8f expected=129 got=129
+[1750] DRV[2]: addr=a732 expected=60 got=60
+[2250] DRV[3]: addr=8709 expected=134 got=134
+[2750] DRV[4]: addr=e171 expected=5f got=5f
+[3250] DRV[5]: addr=1546 expected=10b got=10b
+[3750] DRV[6]: addr=ff9e expected=108 got=108
+[4250] DRV[7]: addr=7a84 expected=c got=c
+[4750] DRV[8]: addr=ccad expected=138 got=138
+[5250] DRV[9]: addr=d20 expected=44 got=44
+[5250] data_out = 1e5
+[5250] MATCH: data_out = 1e5
+[5250] data_out = 129
+[5250] MATCH: data_out = 129
+[5250] data_out = 60
+[5250] MATCH: data_out = 60
+[5250] data_out = 134
+[5250] MATCH: data_out = 134
+[5250] data_out = 5f
+[5250] MATCH: data_out = 5f
+[5250] data_out = 10b
+[5250] MATCH: data_out = 10b
+[5250] data_out = 108
+[5250] MATCH: data_out = 108
+[5250] data_out = c
+[5250] MATCH: data_out = c
+[5250] data_out = 138
+[5250] MATCH: data_out = 138
+[5250] data_out = 44
+[5250] MATCH: data_out = 44
+[5250] Total errors = 0
+$finish called from file "top.sv", line 83.
+$finish at simulation time                 5250
+           V C S   S i m u l a t i o n   R e p o r t 
+Time: 5250
+CPU Time:      0.350 seconds;       Data structure size:   0.0Mb
+Sun May  3 18:18:00 2026
